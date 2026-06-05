@@ -1,0 +1,15 @@
+obj/
+.mrs/
+
+*.o
+*.d
+*.elf
+*.hex
+*.lst
+*.map
+
+*.rar
+*.tar
+*.zip
+
+CH32V307VCT6核心板单片机开发板 32位RISCV控制器 支持RT-Thread/
